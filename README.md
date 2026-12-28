@@ -1,4 +1,5 @@
 <h1 align="center">ALI MOHAMMED NAJI SHALDAH</h1>
+<img width="1280" height="427" alt="5879451972576940667_121" src="https://github.com/user-attachments/assets/d44e67e0-d16d-4e87-bcfc-981b5377cffa" />
 
 <p align="center">
   ⚡ Mechatronics | Robotics | Engineering Design 🤖
