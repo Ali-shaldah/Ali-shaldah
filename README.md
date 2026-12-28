@@ -17,13 +17,24 @@
 
 ## 🛠️ Technical Skills
 
-<!-- Add your technical skills here -->
+<ul>
+  <li>Robotics Project Development</li>
+  <li>Arduino & Microcontroller Programming</li>
+  <li>Computer-Aided Design (CAD)</li>
+  <li>3D Mechanical Modeling</li>
+  <li>Electronic Circuit Design & Simulation</li>
+  <li>Computer Networking Fundamentals</li>
+  <li>C++ Programming Fundamentals</li>
+  <li>Python Programming Fundamentals</li>
+  <li>MATLAB Programming</li>
+<li>Effective Use of AI Tools</li>                                                                                                          </ul>
+
 
 ---
 
 ## ⚙️ Engineering Tools
 
-<!-- Add your engineering software here -->
+
 
 ---
 
