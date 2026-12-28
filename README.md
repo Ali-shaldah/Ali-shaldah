@@ -6,11 +6,14 @@
 
 ---
 
-## 👤 About Me
+## 👤 About Me                                                                                                             
+<p>I am passionate about mechatronics, robotics, engineering design, and programming. I enjoy developing educational robotics projects that serve the community and provide practical solutions to real-world challenges.</p>
 
-<!-- Add your personal introduction here -->
+<p>I embrace challenges as opportunities for growth and enjoy exploring new ideas, technologies, and skills. I am committed to continuous learning and developing my expertise in artificial intelligence, automation, and modern engineering technologies.</p>
 
----
+<p>I firmly believe that through dedication, innovation, and continuous learning, I will one day become a pioneer in my field and make a meaningful impact on a global scale.</p>
+
+<hr>
 
 ## 🛠️ Technical Skills
 
