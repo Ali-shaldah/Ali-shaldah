@@ -34,7 +34,18 @@
 
 ## ⚙️ Engineering Tools
 
+<h3>Engineering Software</h3>
+<p><img src="https://www.google.com/s2/favicons?domain=solidworks.com&amp;sz=64" width="32" alt="SOLIDWORKS"> &nbsp; SOLIDWORKS</p>
+<p><img src="https://www.google.com/s2/favicons?domain=autodesk.com&amp;sz=64" width="32" alt="AutoCAD"> &nbsp; AutoCAD</p>
+<p><img src="https://www.google.com/s2/favicons?domain=labcenter.com&amp;sz=64" width="32" alt="Proteus"> &nbsp; Proteus</p>
+<p><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/arduino/arduino-original.svg" width="32" alt="Arduino"> &nbsp; Arduino IDE</p>
+<p><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matlab/matlab-original.svg" width="32" alt="MATLAB"> &nbsp; MATLAB</p>
+<p><img src="https://upload.wikimedia.org/wikipedia/en/d/dc/Cisco_Packet_Tracer_Icon.png" width="32" alt="Cisco Packet Tracer"> &nbsp; Cisco Packet Tracer</p>
 
+<h3>AI Tools</h3>
+<p><img src="https://www.google.com/s2/favicons?domain=chatgpt.com&amp;sz=64" width="32" alt="ChatGPT"> &nbsp; ChatGPT (OpenAI)</p>
+<p><img src="https://www.google.com/s2/favicons?domain=claude.ai&amp;sz=64" width="32" alt="Claude"> &nbsp; Claude (Anthropic)</p>
+<p><img src="https://www.google.com/s2/favicons?domain=gemini.google.com&amp;sz=64" width="32" alt="Gemini"> &nbsp; Gemini (Google)</p>
 
 ---
 
