@@ -1,16 +1,43 @@
-## Hi there 👋
+<h1 align="center">ALI MOHAMMED NAJI SHALDAH</h1>
 
-<!--
-**Ali-shaldah/Ali-shaldah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  ⚡ Mechatronics | Robotics | Engineering Design 🤖
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👤 About Me
+
+<!-- Add your personal introduction here -->
+
+---
+
+## 🛠️ Technical Skills
+
+<!-- Add your technical skills here -->
+
+---
+
+## ⚙️ Engineering Tools
+
+<!-- Add your engineering software here -->
+
+---
+
+## 🤖 Robotics Projects
+
+<!-- Add your robotics projects here -->
+
+---
+
+## 🎓 Certifications
+
+<!-- Add your certificates and verification links here -->
+
+---
+
+## 🌍 Languages
+
+<!-- Add your languages here -->
+
+---
