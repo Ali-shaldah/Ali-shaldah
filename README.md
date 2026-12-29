@@ -8,7 +8,7 @@
 
 ---
 
-<h2>👤 <a href="#about-me">About Me</a></h2>
+## 👤 About Me
 
 <p>I am passionate about mechatronics, robotics, engineering design, and programming. I enjoy developing educational robotics projects that serve the community and provide practical solutions to real-world challenges.</p>
 
@@ -19,9 +19,7 @@
 ---
 
 <details>
-<summary><strong>🛠️ Technical Skills</strong> — <sub>Click to view</sub></summary>
-
-<br>
+<summary><h2>🛠️ Technical Skills — <sub><sup>Click to view</sup></sub></h2></summary>
 
 <ul>
   <li>Robotics Project Development</li>
@@ -41,9 +39,7 @@
 ---
 
 <details>
-<summary><strong>⚙️ Engineering Tools</strong> — <sub>Click to view</sub></summary>
-
-<br>
+<summary><h2>⚙️ Engineering Tools — <sub><sup>Click to view</sup></sub></h2></summary>
 
 <h3>Engineering Software</h3>
 
@@ -72,9 +68,7 @@
 ---
 
 <details>
-<summary><strong>🤖 Robotics Projects</strong> — <sub>Click to view</sub></summary>
-
-<br>
+<summary><h2>🤖 Robotics Projects — <sub><sup>Click to view</sup></sub></h2></summary>
 
 <!-- Add your robotics projects here -->
 
@@ -83,9 +77,7 @@
 ---
 
 <details>
-<summary><strong>🎓 Certifications</strong> — <sub>Click to view</sub></summary>
-
-<br>
+<summary><h2>🎓 Certifications — <sub><sup>Click to view</sup></sub></h2></summary>
 
 ### 1. Apply AI at Work – Pathway Completion Certificate
 
@@ -108,9 +100,7 @@ Completed three courses:
 ---
 
 <details>
-<summary><strong>🌍 Languages</strong> — <sub>Click to view</sub></summary>
-
-<br>
+<summary><h2>🌍 Languages — <sub><sup>Click to view</sup></sub></h2></summary>
 
 <!-- Add your languages here -->
 
