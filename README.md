@@ -78,7 +78,8 @@ To design an Arduino-based system that monitors the water level in a tank and al
 
 Project Report & Source Code:
 
-[📄 View PDF Report](PDF_LINK)
+[📄 View PDF Report](https://github.com/user-attachments/files/36979579/Water_Tank_Level_Monitoring_System.pdf)
+
 
 Project Images:
 
