@@ -69,7 +69,7 @@
 
 <details>
 <summary><h2>🤖 Robotics Projects — <sub><sup>Click to view</sup></sub></h2></summary>                                                   
-<b>⭐ DoseMemory – Automated Syringe Control and Data Logging System</b>
+                                                                                                                                           <b>⭐ DoseMemory – Automated Syringe Control and Data Logging System</b>
 
 Project Objective:
 
