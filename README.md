@@ -84,8 +84,9 @@ Project Images:
 
 <table align="center">
   <tr>
-    <td align="center"><img src="IMAGE_1_LINK" height="250" alt="Empty Tank Indicator"></td>
-    <td align="center"><img src="IMAGE_2_LINK" height="250" alt="Full Tank Indicator"></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/fee86236-7d0e-41ee-a69a-4b06d869a27c" width="250" height="250" alt="Empty Tank Indicator"></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/5ed4da56-600c-4364-ad60-8a1c16eca43e" width="250" height="250" alt="Full Tank Indicator"></td>
+
   </tr>
   <tr>
     <td align="center">Empty Tank Indicator</td>
