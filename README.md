@@ -92,10 +92,11 @@ Project Images:
 
 
 
+
 <table>
 <tr>
 <td align="center"><img src="https://github.com/user-attachments/assets/2cbe1c51-9809-4a1e-9260-d4b5420ced6e" width="250" height="250" alt="Final Hardware Prototype"></td>
-<td align="center"><img src="https://github.com/user-attachments/assets/33891896-537f-4434-b54c-b86e15a7e9d2" width="250" height="250" alt="Python Control Interface"></td>
+ <td align="center"><img src="https://github.com/user-attachments/assets/1a105462-20c7-4417-bd88-1b630f8f6122" width="250" height="250" alt="Python Control Interface"></td>
 </tr>
 <tr>
 <td align="center">Final Hardware Prototype</td>
