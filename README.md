@@ -68,9 +68,44 @@
 ---
 
 <details>
-<summary><h2>🤖 Robotics Projects — <sub><sup>Click to view</sup></sub></h2></summary>
+<summary><h2>🤖 Robotics Projects — <sub><sup>Click to view</sup></sub></h2></summary>                                                   
+     ### ⭐ DoseMemory – Automated Syringe Control and Data Logging System
 
-### 1. Water Tank Level Monitoring System
+Project Objective:
+
+To develop an Arduino-based prototype for automated syringe control, estimated volume monitoring, operation logging, and environmental monitoring through a Python-based graphical user interface.
+
+Intended Application:
+
+The project aims to explore the automation of liquid medication withdrawal and operation logging to support the future preparation of intravenous solutions, with the goal of reducing manual errors, improving preparation consistency, and enhancing operation traceability.
+
+Project Report & Source Code:
+
+[📄 View PDF Report](PDF_LINK)
+
+[💻 Arduino Source Code](https://github.com/Ali-shaldah/Ali-shaldah/blob/main/DoseMemory_Arduino_code.ino)
+
+
+[💻 Python Source Code](https://github.com/Ali-shaldah/Ali-shaldah/blob/main/DoseMemory_Python_Code.py)
+
+Project Images:
+
+
+
+<table>
+<tr>
+<td align="center"><img src="https://github.com/user-attachments/assets/2cbe1c51-9809-4a1e-9260-d4b5420ced6e" width="250" height="250" alt="Final Hardware Prototype"></td>
+<td align="center"><img src="https://github.com/user-attachments/assets/33891896-537f-4434-b54c-b86e15a7e9d2" width="250" height="250" alt="Python Control Interface"></td>
+</tr>
+<tr>
+<td align="center">Final Hardware Prototype</td>
+<td align="center">Python Control Interface</td>
+</tr>
+</table>
+
+<sub><b>Note:</b> This project is an educational engineering prototype developed with limited resources to demonstrate the feasibility of a proposed concept. It is intended solely for educational and conceptual demonstration purposes, not for clinical testing or medical use.</sub>
+
+---                                                                                                                                   ### **⭐ Water Tank Level Monitoring System**
 
 Project Objective:
 
