@@ -69,8 +69,8 @@
 
 <details>
 <summary><h2>🤖 Robotics Projects — <sub><sup>Click to view</sup></sub></h2></summary>                                                   
-                                                                                                                                           <b>⭐ DoseMemory – Automated Syringe Control and Data Logging System</b>
-
+                                                                                                                                          ### <b>⭐ DoseMemory – Automated Syringe Control and Data Logging System</b>
+                                                                                                                                               
 Project Objective:
 
 To develop an Arduino-based prototype for automated syringe control, estimated volume monitoring, operation logging, and environmental monitoring through a Python-based graphical user interface.
