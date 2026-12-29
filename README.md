@@ -70,7 +70,32 @@
 <details>
 <summary><h2>🤖 Robotics Projects — <sub><sup>Click to view</sup></sub></h2></summary>
 
-<!-- Add your robotics projects here -->
+### 1. Water Tank Level Monitoring System
+
+Project Objective:
+
+To design an Arduino-based system that monitors the water level in a tank and alerts the user when the tank is full or empty using LED indicators.
+
+Project Report & Source Code:
+
+[📄 View PDF Report](PDF_LINK)
+
+Project Images:
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="IMAGE_1_LINK" height="250" alt="Empty Tank Indicator"></td>
+    <td align="center"><img src="IMAGE_2_LINK" height="250" alt="Full Tank Indicator"></td>
+  </tr>
+  <tr>
+    <td align="center">Empty Tank Indicator</td>
+    <td align="center">Full Tank Indicator</td>
+  </tr>
+</table>
+
+<sub><b>Note:</b> Although simple, this project addresses a practical challenge frequently faced in our local community: water scarcity. It helps reduce water waste and improves awareness of the available water supply.</sub>
+
+---
 
 </details>
 
