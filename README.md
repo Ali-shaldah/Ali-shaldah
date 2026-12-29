@@ -81,7 +81,7 @@ The project aims to explore the automation of liquid medication withdrawal and o
 
 Project Report & Source Code:
 
-[📄 View PDF Report](PDF_LINK)
+[📄 View PDF Report](https://github.com/user-attachments/files/36988726/DoseMemory_English-1.pdf)
 
 [💻 Arduino Source Code](https://github.com/Ali-shaldah/Ali-shaldah/blob/main/DoseMemory_Arduino_code.ino)
 
