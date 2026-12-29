@@ -58,7 +58,22 @@
 
 ## 🎓 Certifications
 
-<!-- Add your certificates and verification links here -->
+### 1. Apply AI at Work – Pathway Completion Certificate
+
+- Issued by: OpenAI Academy
+- Issued: December 29, 2026
+
+Completed three courses:
+- AI Foundations
+- Applied AI Foundations
+- Agents and Workflows
+
+<a href="https://oaiacademy.credential.net/e367b6e2-9cca-4c37-b9da-372afe31d3b4">
+  <img src="https://github.com/user-attachments/assets/afc9991d-e053-455f-8959-3ec25bc699cd" width="500" alt="OpenAI Academy Certificate">
+</a>
+
+[Verify Credential](https://oaiacademy.credential.net/e367b6e2-9cca-4c37-b9da-372afe31d3b4)
+
 
 ---
 
