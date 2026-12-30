@@ -105,7 +105,16 @@ Project Images:
 </table>
 
 <sub><b>Note:</b> This project is an educational engineering prototype developed with limited resources to demonstrate the feasibility of a proposed concept. It is intended solely for educational and conceptual demonstration purposes, not for clinical testing or medical use.</sub>
+<details>
+<summary><b>🎥 Project Demonstration</b></summary>
 
+
+
+https://github.com/user-attachments/assets/e713d7cf-e3bb-46d9-85e6-58f646c9bb26
+
+
+
+</details>
 ---                                                                                                                                   ### **⭐ Water Tank Level Monitoring System**
 
 Project Objective:
