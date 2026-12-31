@@ -154,13 +154,31 @@ Project Images:
 
  📚 Course Completion Certificates :
 
+⭐ OpenCV Bootcamp – Certificate of Excellence ⭐
+
+- Issued by: OpenCV University
+- Issued: December 31, 2026
+- Time to Complete: 2 days
+
+ //Topics Covered:
+- Computer Vision Fundamentals
+- Image Processing with OpenCV
+- Image Enhancement and Segmentation
+  
+<a href="https://courses.opencv.org/certificates/0f21d4efffae499b95d83d6be046a250">
+  <img src="https://github.com/user-attachments/assets/65c80d57-ea8c-4110-8c22-8f07143ce080" width="500" alt="OpenCV University Certificate">
+</a>
+
+[Verify Credential](https://courses.opencv.org/certificates/0f21d4efffae499b95d83d6be046a250)
+
+---
 ⭐Apply AI at Work – Pathway Completion Certificate⭐
 
 - Issued by: OpenAI Academy
 - Issued: December 29, 2026
 - Time to Complete: 1 day
   
-Completed three courses:
+//Completed three courses:
 - AI Foundations
 - Applied AI Foundations
 - Agents and Workflows
