@@ -152,11 +152,14 @@ Project Images:
 <details>
 <summary><h2>🎓 Certifications — <sub><sup>Click to view</sup></sub></h2></summary>
 
-### 1. Apply AI at Work – Pathway Completion Certificate
+ 📚 Course Completion Certificates :
+
+⭐Apply AI at Work – Pathway Completion Certificate⭐
 
 - Issued by: OpenAI Academy
 - Issued: December 29, 2026
-
+- Time to Complete: 1 day
+  
 Completed three courses:
 - AI Foundations
 - Applied AI Foundations
